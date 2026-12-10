@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> is the dancer shown in <Picture 1>: an original fictional young woman dancer with warm brown skin and black hair in a high round bun. Her outfit comes from <Picture 1>: a fitted charcoal-grey long-sleeve top, high-waisted olive-green wide-leg cargo pants and white low-top sneakers.
+<Subject 2> is the empty modern concert stage shown in <Picture 2>: the glossy dark floor, the curved LED wall with blue and magenta light and the truss lights of <Picture 2>. The stage has a raised deck with a dark front edge, a large LED screen at the back, black speaker stacks and lighting towers with a truss on both sides, and a few small floor lights.
+summary:
+<Subject 1> performs a floor dance routine alone on <Subject 2>, low on the floor, full body in frame.
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - her face, hairstyle and the complete outfit of <Picture 1> stay identical in every frame.
+<Subject 2> (appears in [Shot 1]): fully_preserved - the stage, back wall and lights are exactly those of <Picture 2>. The stage has a raised deck with a dark front edge, a large LED screen at the back, black speaker stacks and lighting towers with a truss on both sides, and a few small floor lights.
+detailed_description:
+The target video is a photorealistic concert stage performance video, cinematic stage lighting, natural skin texture, sharp focus.
+[Shot 1] A full-body vertical shot of <Subject 2> from the audience in which the camera slowly circles a quarter turn around her. From the first frame <Subject 1>, in the outfit of <Picture 1>, performs a floor dance low on the floor: kneeling, sitting back on her heels, leaning forward onto her hands and crawling forward on her hands and knees, then sitting back onto her heels; her knees and palms stay on the floor and she never stands up. Every arm, hand, leg and body movement follows the choreography precisely; her hair swings with each move. Both hands keep five clearly separated fingers. The camera moves smoothly and continuously along a slow 90-degree arc around her, always keeping her full body in frame.
+overall_soundscape:
+Upbeat electronic dance track from the stage speakers, soft echo of a large hall.
+non_diegetic_music:
+N/A
+
+(take 1)

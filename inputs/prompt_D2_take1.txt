@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> is the dancer shown in <Picture 1>: an original fictional young man dancer with short textured dark-brown hair and light stubble. His outfit comes from <Picture 1>: an oversized plain white hoodie, black relaxed-fit joggers and black-and-white high-top sneakers.
+<Subject 2> is the empty bright dance rehearsal studio shown in <Picture 2>: the light oak wooden floor, the white brick back wall and the large windows of <Picture 2>. The studio has a light wooden floor, a full-width wall mirror with a wooden ballet barre on the back wall and tall windows along the left wall.
+summary:
+<Subject 1> performs a floor dance routine alone on <Subject 2>, low on the floor, full body in frame.
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - his face, hairstyle and the complete outfit of <Picture 1> stay identical in every frame.
+<Subject 2> (appears in [Shot 1]): fully_preserved - the studio floor, back wall and windows are exactly those of <Picture 2>. The studio has a light wooden floor, a full-width wall mirror with a wooden ballet barre on the back wall and tall windows along the left wall.
+detailed_description:
+The target video is a photorealistic dance rehearsal video in a daylight studio, natural skin texture, sharp focus.
+[Shot 1] A full-body vertical shot inside <Subject 2> in which the camera slowly circles a quarter turn around him. From the first frame <Subject 1>, in the outfit of <Picture 1>, performs a floor dance low on the floor: kneeling upright, lowering his hips to one side to sit on the floor with one hand on the floor for support, swivelling his hips to turn and face the other side on his knees and shins, then rising back up to kneel upright; he never stands up. Every arm, hand, leg and body movement follows the choreography precisely; his hair swings with each move. Both hands keep five clearly separated fingers. The camera moves smoothly and continuously along a slow 90-degree arc around him, always keeping his full body in frame.
+overall_soundscape:
+Light rhythmic practice music from a small speaker, quiet studio room tone, soft sounds of hands and knees on the wooden floor.
+non_diegetic_music:
+N/A
+
+(take 1)
